@@ -1,0 +1,8 @@
+{
+  "CLIENTE_001": {
+    "nome": "JOAO",
+    "qr_image": "https://i.imgur.com/EXEMPLO.png",
+    "mensagem": "Pague sua mensalidade",
+    "whatsapp": "5511999999999"
+  }
+}
